@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- Custom glow animation ---- */
+@layer utilities {
+  @keyframes shine {
+    0%   { box-shadow: 0 0 5px #38bdf8, 0 0 10px #38bdf8, 0 0 15px #38bdf8; }
+    50%  { box-shadow: 0 0 15px #0ea5e9, 0 0 25px #0ea5e9, 0 0 40px #0ea5e9; }
+    100% { box-shadow: 0 0 5px #38bdf8, 0 0 10px #38bdf8, 0 0 15px #38bdf8; }
+  }
+
+  .animate-shine {
+    animation: shine 2s infinite ease-in-out;
+  }
+}
